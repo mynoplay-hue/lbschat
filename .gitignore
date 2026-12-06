@@ -1,0 +1,10 @@
+# Исходники и сборка не публикуются: они ведутся в закрытом репозитории.
+src/
+build/
+test/
+tools/
+package.json
+package-lock.json
+node_modules/
+.DS_Store
+*.log
