@@ -9,7 +9,7 @@
 // @require     https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js
 // @require     https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js
 // @updateURL   https://raw.githubusercontent.com/mynoplay-hue/lbschat/main/ChatPro.user.js
-// @downloadURL https://cdn.jsdelivr.net/gh/mynoplay-hue/lbschat@main/ChatPro.user.js
+// @downloadURL https://raw.githubusercontent.com/mynoplay-hue/lbschat/main/ChatPro.user.js
 // @supportURL  https://github.com/mynoplay-hue/lbschat
 // @homepageURL https://github.com/mynoplay-hue/lbschat#readme
 // @grant       none
