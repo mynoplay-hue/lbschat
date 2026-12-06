@@ -8,3 +8,6 @@ package-lock.json
 node_modules/
 .DS_Store
 *.log
+
+# Внутренняя документация — только в приватном репозитории
+README-DEV.md
