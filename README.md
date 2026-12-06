@@ -11,16 +11,19 @@
 1. Установите расширение **Tampermonkey** ([Chrome](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo), [Firefox](https://addons.mozilla.org/firefox/addon/tampermonkey/), [Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)).
 2. Нажмите ссылку — Tampermonkey сам предложит установить скрипт:
 
-   ### 👉 [**Установить Chat Pro 2.9**](https://github.com/mynoplay-hue/lbschat/releases/latest/download/ChatPro.user.js)
+   ### 👉 [**Установить Chat Pro 2.9**](https://raw.githubusercontent.com/mynoplay-hue/lbschat/main/ChatPro.user.js)
 3. Зайдите в игру и нажмите **Home**.
 
-### Прямые ссылки
+### Ссылки для скачивания
 
 | Что | Ссылка |
 |---|---|
-| Установка / последний релиз | `https://github.com/mynoplay-hue/lbschat/releases/latest/download/ChatPro.user.js` |
-| Файл из ветки `main` | `https://raw.githubusercontent.com/mynoplay-hue/lbschat/main/ChatPro.user.js` |
-| Зеркало (если GitHub недоступен) | `https://cdn.jsdelivr.net/gh/mynoplay-hue/lbschat@main/ChatPro.user.js` |
+| **Основная (GitHub)** | https://raw.githubusercontent.com/mynoplay-hue/lbschat/main/ChatPro.user.js |
+| **Зеркало (если GitHub недоступен)** | https://cdn.jsdelivr.net/gh/mynoplay-hue/lbschat@main/ChatPro.user.js |
+| Страница релизов | https://github.com/mynoplay-hue/lbschat/releases |
+
+Любую из ссылок можно отправить другу — Tampermonkey предложит установку автоматически.
+Чтобы просто сохранить файл: правый клик по ссылке → «Сохранить как…».
 
 ---
 
@@ -28,6 +31,7 @@
 
 Скрипт обновляется сам: Tampermonkey проверяет `@updateURL` и предлагает новую версию
 (по умолчанию — раз в сутки; вручную: иконка Tampermonkey → «Проверить обновления скриптов»).
+Если GitHub у вас недоступен, скачивание идёт с зеркала jsDelivr (`@downloadURL`).
 
 Дополнительно сам чат раз в ~20 минут сверяется с [`control.json`](control.json) и, если вышла
 новая версия, показывает уведомление со ссылкой на скачивание.
