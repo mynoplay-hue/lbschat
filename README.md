@@ -2,7 +2,7 @@
 
 Чат для [littlebigsnake.com](https://littlebigsnake.com/): комнаты, ответы на сообщения, эмодзи, картинки, перевод, темы, тосты и горячие клавиши.
 
-**Текущая версия: 2.9**
+**Текущая версия: 3.5**
 
 ---
 
@@ -11,7 +11,7 @@
 1. Установите расширение **Tampermonkey** ([Chrome](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo), [Firefox](https://addons.mozilla.org/firefox/addon/tampermonkey/), [Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)).
 2. Нажмите ссылку — Tampermonkey сам предложит установить скрипт:
 
-   ### 👉 [**Установить Chat Pro 2.9**](https://raw.githubusercontent.com/mynoplay-hue/lbschat/main/ChatPro.user.js)
+   ### 👉 [**Установить Chat Pro 3.5**](https://raw.githubusercontent.com/mynoplay-hue/lbschat/main/ChatPro.user.js)
 3. Зайдите в игру и нажмите **Home**.
 
 ### Ссылки для скачивания
