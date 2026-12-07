@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "latestVersion": "2.9",
+  "latestVersion": "3.5",
   "minVersion": "2.9",
   "blockedVersions": [],
   "message": "",
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
 }
